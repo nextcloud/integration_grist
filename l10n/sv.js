@@ -14,6 +14,6 @@ OC.L10N.register(
     "To create an API key, go to the \"Developer\" section of your Grist Account settings." : "Skapa en API-nyckel genom att gå till avsnittet ”Developer” i inställningarna för ditt Grist-konto.",
     "Grist instance address" : "Grist-instansens adress",
     "API key" : "API-nyckel",
-    "Grist API key" : "Grist API-nyckel"
+    "Grist API key" : "API-nyckel för Grist"
 },
 "nplurals=2; plural=(n != 1);");
