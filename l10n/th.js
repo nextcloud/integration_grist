@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "Grist documents" : "เอกสาร Grist",
     "Bad HTTP method" : "เมธอด HTTP ไม่ถูกต้อง",
-    "Bad credentials" : "ข้อมูลรับรองไม่ถูกต้อง",
+    "Bad credentials" : "ข้อมูลประจำตัวไม่ถูกต้อง",
     "Connected accounts" : "บัญชีที่เชื่อมต่อ",
     "Grist Integration" : "การผสานรวม Grist",
     "Connect to your Grist instance to search for documents and add links via Smart Picker" : "เชื่อมต่อกับอินสแตนซ์ Grist ของคุณเพื่อค้นหาเอกสารและเพิ่มลิงก์ผ่าน Smart Picker",
